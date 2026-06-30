@@ -70,7 +70,7 @@ agent harnesses against a shared and reproducible standard.
 </td>
 <td width="33%" valign="top">
 
-#### [kolega-scan](https://github.com/kolega-ai/kolega-scan)
+#### kolega-scan <sub>· coming soon</sub>
 
 Our open-source, provider-agnostic security-scanning harness — the open core
 of the managed Kolega DevSec platform.
