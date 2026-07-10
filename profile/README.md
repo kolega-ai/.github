@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kolega-ai/.github/main/profile/assets/kolega-icon.png" width="76" alt="Kolega Labs" />
+<img src="https://raw.githubusercontent.com/kolega-ai/.github/main/profile/assets/kolega-app-icon.png" width="76" alt="Kolega Labs" />
 
 # Kolega Labs
 
