@@ -4,7 +4,7 @@
 
 # Kolega Labs
 
-**Building AI-native software, developer tools and security infrastructure.**
+### Building AI-native software, developer tools and security infrastructure.
 
 We help organisations create, operate and secure AI-native software through
 commercial products, open-source infrastructure and applied research.
@@ -70,7 +70,7 @@ agent harnesses against a shared and reproducible standard.
 </td>
 <td width="33%" valign="top">
 
-#### kolega-scan <sub>· coming soon</sub>
+#### [kolega-scan](https://github.com/kolega-ai/kolega-scan)
 
 Our open-source, provider-agnostic security-scanning harness — the open core
 of the managed Kolega DevSec platform.
